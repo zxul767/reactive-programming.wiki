@@ -21,4 +21,4 @@ The other less common parameter to `debounce` is which element of each cluster d
 For a more in-depth understanding of `debounce`, continue to [`debounce 301`]()
 
 ### Related
-[`debounce 101`](https://github.com/zxul767/reactive-programming/wiki/Debounce-201)
+[`debounce 101`](https://github.com/zxul767/reactive-programming/wiki/Debounce-101)
