@@ -2,7 +2,7 @@
 ### Reminder Phrase
 _Wait until the dust settles_
 
-This phrase will typically make more sense after you've understood [`debounce 201`]()
+This phrase will typically make more sense after you've understood [`debounce 201`](https://github.com/zxul767/reactive-programming/wiki/Debounce-201)
 
 ### Informal Definition
 `debounce` squashes clusters of events into a single event.
