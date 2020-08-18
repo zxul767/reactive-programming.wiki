@@ -1,6 +1,6 @@
 # `debounce 101`
-### Informal Definition
-`debounce` squashes clusters of events into a single event.
+### 📗 Informal Definition
+`debounce` squashes clusters of events into a single events.
 
 ![debounce illustration](https://i2.wp.com/css-tricks.com/wp-content/uploads/2016/04/debounce-leading.png)
 
@@ -12,5 +12,8 @@
 ### Reminder Phrase
 > _Wait until the dust settles_
 
-### Further Reading
+### ⚠️ Caveats
+The image above depicts the basic idea for `debounce`, but it can be misleading. The filtered event is never really emitted at the same time it was processed because, by its own nature, `debounce` needs to wait for a certain period of time, so the event will instead be emitted sometime after the last event in the cluster.
+
+### 📚 Further Reading
 For a more in-depth understanding of `debounce`, continue to [`debounce 201`](https://github.com/zxul767/reactive-programming/wiki/Debounce-201)
