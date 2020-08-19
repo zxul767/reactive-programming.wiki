@@ -11,6 +11,8 @@
 
 + _Scroll-triggered processing_, where sometimes a user can scroll very quickly through a list and you want to "wait until the dust settles" before triggering some processing (e.g., rendering the resulting viewport.)
 
++ _Detecting multi-click events_, where you want to process some event only on double or even triple clicks of the mouse.
+
 ### ⚠️ Caveats
 The image above depicts the basic idea for `debounce`, but it can be misleading. The filtered event is never really emitted at the same time it was processed because, by its own nature, `debounce` needs to wait for a certain period of time, so the event will instead be emitted sometime after the last event in the cluster.
 
