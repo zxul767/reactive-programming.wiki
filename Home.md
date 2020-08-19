@@ -11,3 +11,6 @@ In this ebook, I take a stab at fixing this problem. Each topic is sliced and pr
 # Table of Contents
 + [Debounce](https://github.com/zxul767/reactive-programming/wiki/Debounce-101)
   + [101](https://github.com/zxul767/reactive-programming/wiki/Debounce-101), [201](https://github.com/zxul767/reactive-programming/wiki/Debounce-201)
+
+# Notes
++ Apparently I'm [not the only one](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754) who has found the lack of adequate material frustrating.
