@@ -1,7 +1,9 @@
 # Introduction
-[ReactiveX](http://reactivex.io/) is a really cool and interesting concept in programming. It's a shame that not many people understand it because I think it can make people's lives really easy when used appropriately.
+[ReactiveX](http://reactivex.io/), a particular implementation of [Reactive Programming](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754), is a really cool and interesting concept in programming. It's a shame that not many people understand it because I think it can make people's lives really easy when used appropriately.
 
 The [official documentation](https://rxjs-dev.firebaseapp.com/guide/overview) is helpful to grasp the basics, but once you start looking at the [operators](http://reactivex.io/documentation/operators.html) and beyond, the level of difficulty increases steeply. This short ebook is aimed to help cover that gap.
+
+This ebook assumes that you have a general understanding of Reactive Programming (see the links in the notes if you need an introduction), and are now looking to understand the set of operators available to you in [most implementations](http://reactivex.io/languages.html).
 
 # How this ebook is organized
 I have often been frustrated by the way books, articles, blog posts, and other online publications present information. They (implicitly) assume that one has the time (and the patience) to read through all the details about a topic, but that is not true in today's world. Probably the worst example of this is [Wikipedia](https://www.wikipedia.org/) (they now have [Simple Wikipedia](https://simple.wikipedia.org/wiki/Main_Page) but I think there's a good opportunity to improve and bridge the two versions.)
